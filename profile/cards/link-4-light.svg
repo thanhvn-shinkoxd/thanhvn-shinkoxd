@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="92" viewBox="0 0 300 92" role="img" aria-label="Repositories — 4 public repos">
+  <title>Repositories — 4 public repos</title>
+  <style><![CDATA[
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url(data:font/woff2;base64,d09GMgABAAAAAAWEABAAAAAACrgAAAUoAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVF4AdBEICoh4hzMLJgABNgIkA0gEIAWEPgcgDAcbswhRlFHObGRfHfBU5GU3RIJQhLoNzdt42NBODasVyjU0YNjvw/IoqK+xt563+2k3gOhSUZFw5JAUoDz7Y8P2CIVCsECsiYfP03/pnMxoR7abk/eSZkLmlBhSfoon4Uyd7NtHmNxbGISecRi41/9l/oX7HwAediYcIP5wv9T/7toKNBPomvzsqKIx+W4VIBttgM3dFGWzovHABjawHbYbFIRrgb++IAJyAADDI4RwJBApMohIHkJAoEYybHC4vQ8E4gH+C0BAoA9NNNEU7xrPuA5Cx/y5bWI4CDRgb6dNWw2jIBBQBB6AdDqJHdeawNtiTWey2KgtBjBnb62kPCDAIIOvLQ6cPQBwkQbe/PPvAex/Tz0NYHtfPABrs2dAAz+ESGNACR+ghWjbWqsHA9afbhTLR7SJ5Y9DmAoAgAAHmLymwc4C1mTTSoAuWwa8bmO3Mqovqx8SzgdPAymOgYnNKAfvC4LVkwSuTd0TJ+2z165Atx22J0BU/q98DEW90AJQfCG47q442guu1jSEgV2KLE27/cag/Ex5XmpVwPOL8uLzYnuLi3KCYyKO3btH9u78YXxpMBfHHmjkfghrRu+rM4CQiMyvjpEHAMC5cMzEW0bvQvbejMR9yTXx3AL8QJ8j0kXNxIO7pHwPcgaJd7id5lMs3zIkKrqgXIuEAE3Vkj57iSBYaDp0OL6w34/gSuEH+FXn9oNBAIrAzvfiQwFbAxO9l0psvknEsdstlysHHj3Cpo28IcG3nMdxx0Uw65ys/03SeO7omRwxQMjglr1WGXPRbmnO3+eDEOVoLWEEhKJtXHIZm32FWHoJzLqofPYS6aQyFdXabkNRmyj7Upm3cuGiaqaxto5hqxeBtiB5TzMVHWnjn/G7sGnR0STXwvQaxjS71bGIo6MGMXADZK2pgiy5gdwYlKD1ZTI12kDLVPgZaY3bJBrkM2F1dR1LkxtJlqmrhjUZvGjQbQIFkLZCqqY2QKkKuVCtoYK6AZl6TnmD9LeRD5R7unPoLARZsgGxKMUP9HM35hzhfB+c48DE0qasHLbkC79QFJU+ID7JgYJoTZlUjdbQUhV10ZRFhdYiqXpr1FWHEFwDEaqrpbEhfhWgOPuMt0VGU1yzvFc/qtlNFSq6y6qZ3hYyOhqbtmvSvxp4M4AohKDvLGQP2WKS4XA73z5oHlVJ+AREymtrIAvVILFqLj2sjVeiwnxZbWbG+/stRHdIZ3Njq6pbnd2ladnBD//Py65405Y+80ALMRTS3dbcrh3QA2tTZxvLbOW2buW3vuBeMFT9Bg7k0zgdOjWvJil5VTWUk+Wf1rkdYMuu1uXiY/rcK7nfz/D7QMGSnpRUTiLhUlN60BG14Q8kKWy+bwJgAWDdLii7iwDr9zEbrzg1YQNf0859BHhy+8iO7OaPb376WaPbhtxrIIkBIPjfArZ4gvD6ecDwnUVdJx9hlYr6vanYNOUVoN6qDLp/EwDeIaDIatIcJXnE7RwGREZxyGeAs/yo6KLGC7qRx3W6Y8AauqeHmZ6gSjstSZd0PkEOZZP8FkHlD2HDVy4AB+YSjNEZ18JDZ5SNwSATGwsrj1YmHjQXHZtxbh0E4wRFOCYWXqN0XAaYuLjZpn5KrFyxcmXK9P1iKUc8qLG+6rSi1R0+tDH6A/sZAofJXE80XdVdGiXF+jpgGsOVt+vmIrAzMehuh3h5WAlcIHfulsd5OLjVKlHCwjbZ6aVXzPDtM5UcMNuS55bz+ODr9z/lAKL9pP5vfgIAAAA=) format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  src: url(data:font/woff2;base64,d09GMgABAAAAAAVUABAAAAAACowAAAT4AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVEwAdBEICoh4hxsLJgABNgIkA0gEIAWEJgcgDAcbcQjILgbs1uIjJhERb0uTxplavL89rfvFw/f7mefeD4GX3QKC6qwuKQBSrNgmlQtCt8IDK1WWVXW1zQ/vaS+bk9GVx2RCu2UQU3K47Gj+Cfq+/i/zL9z/APCw6zX/f9ZmvQ/eCNG88TqR1GmkQz2dJNSaafMIiVD1debJPC6NNAmR0DboblIwzp6jPygwAKRaCKHSCB09oZgUAn2rxUEOk1VN4KOGsSDQt4+c28D1zIf9diMEIM41VDIB/WDaF5wYD02DevBBQFAD6BKtPK60Ueclt3OJupx2uwTg6MVxA1KjECDpcbXDlUcOAngF6zmq//8fYD4c0vWAvHz9GOTWfAas5ymErsRigGz+M89VajsC3HvSr0cChcU8VELGfIBAQrT5BeQlgPwLkKiwmLtAPA+3ABbEvXjaergGgygaemaOsXTQBzgm1r3uGzbZaJ2n2xqrC5A40FjzwEKAzcAiEDcA4h2wHFgMQEohxwpurtrQFxPzessmE1ai6LyFk1GTEXtCQ/z8SlNmHj6E4YOydrQDdavKzH1kdA/t357zCNnRh35TnCvC0eMJAI6WPiMtmb4DhndHoNgePUYaa0Y33Gpbhc3cZmAPHsDIQzBw2NdjvZ3zT7xYkFL1YyKLiYnGYmU9PI8VM42HdqPLzZ6YK4UeoFedb4bOCRSMvt/T73LmttwEbPVprOgiMrqQ3lJ2IMOmG0itOYP2p08Rp4nmNyHQiekz2YuHIPs5vFYYqUrexXU/rXzgH4O4gw0BLM4Hcy4go4vthzgPw3NVzz6Xa4mcPnlZmeHRorR546x29iItcToNP0NooaNXXFulOBenGX1Gr3F/EX/ub9RFjYOW/uV94avGdcmt+By8NTmpLW1OWhsk9kg1ntUnn6PI6sVocbsxrVsnLTYmp65Im5u2MjXZKKbdOlv8IJ1SrCIy+4rmFIVoipMlytI3GGwUZI9miHN1Y/7kaFNocUJWV3o6nRX+DnHs0SXFTgvj2B4rTEqvk8jqiJOHLDJhAjthhwUkXVKJZ/bJZ8kRijCylELsotkI5denNq6fRVCpKQ5iFu6EqtfPRjVx56/pW14o7alPy7zdGvHuU9YMhd+luGerU8Oobfd+eE07ZegXTmUQmuSUcqINIroF1wU4yaCjf/OlifcZ8ZO2KXy7/VrLK6pVTRS/y1DvXkzz9nL4EmNCXEwz6dvv31VVWadv04L6ZFtrddByy/K142vvW+4H4Wkr8Kf2NC471UI3E5nJSWVEM91CjdhhxuKS41FL50mP8W9up7fBrhH/BIt1gh+VQm7lBZtdsLC41BOOgdxbhSQfQZBTdVMs9rs3MPdf1736A/h2b8ea5PHP7vybi5Gd7t8gtBIEn5Y/Lw2wvmABINzUwmyDDglVUE0nNasg1kMOQQ8oQAKVUPSfAF8hsNBi6HoD7RFPqySKaahE3cMX+F2IwmrXRKnri6gyZYaotlWfqLESKWxtxlYJBpaKWl1fRPMM9H/afCjOMDHoZ1TOrp+exqBWFA0VNbsKFDs5q34aRjbVTIxMZORM9Ia0oBDYjJ3HYkqVKFWKlIU+Jmcw26fuPkcFuZwDLbj/7VsVTMxGWJ9ivJgrOcCYmhpADXBBrI6VZ7Qog0uxIo4ko2ZineQSbonZmStYtiSPUNEMHs9hQKJBJgZJBwyb9MSIiDtXv3FSgVD+ARlvHnMAAAA=) format('woff2');
+}
+text {
+  font-family: 'JetBrains Mono', monospace;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+    .badge {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: lPop 0.5s ease-out 1 both;
+      animation-delay: 0.24s;
+    }
+    .lb {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: lPop 0.4s ease-out 1 both;
+    }
+    @keyframes lPop {
+      from { opacity: 0; transform: scale(0.45); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  
+  ]]></style>
+  <defs>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#F2F6FC"/>
+    </linearGradient>
+    <radialGradient id="glow-warm" cx="0.08" cy="0.08" r="0.55">
+      <stop offset="0%" stop-color="#D99457" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#D99457" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-sky" cx="0.92" cy="0.92" r="0.6">
+      <stop offset="0%" stop-color="#5588CC" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#5588CC" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="298" height="90" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="300" height="92" fill="url(#card-bg)"/>
+    <rect x="0" y="0" width="300" height="92" fill="url(#glow-warm)"/>
+    <rect x="0" y="0" width="300" height="92" fill="url(#glow-sky)"/>
+  </g>
+  <rect x="1" y="1" width="298" height="90" rx="18" fill="none" stroke="#DCE5F2" stroke-width="1.6"/>
+  <line x1="22" y1="2.2" x2="278" y2="2.2" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1"/>
+  
+    <g class="badge">
+      <rect x="20" y="16" width="44" height="44" rx="12" fill="#EBF1F8" stroke="#DCE5F2" stroke-width="1.2"/>
+      <g transform="translate(30, 26) scale(1)" color="#6E72D4"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H19v16H7.5A2.5 2.5 0 0 0 5 20.5V4.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M5 18.5A2.5 2.5 0 0 1 7.5 16H19v5H7.5A2.5 2.5 0 0 1 5 18.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 7h6M9 10.5h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></g>
+    </g>
+    <text x="78" y="36" font-size="16" font-weight="700" fill="#1E293B">Repositories</text>
+    <text x="78" y="56" font-size="12" font-weight="400" fill="#64748B">4 public repos</text>
+    <rect x="20" y="72" width="10" height="5.5" rx="2.5" fill="#6E72D4" opacity="0.85" class="lb" style="animation-delay:0.45s"/><rect x="34" y="72" width="10" height="5.5" rx="2.5" fill="#6A75D3" opacity="0.85" class="lb" style="animation-delay:0.51s"/><rect x="48" y="72" width="10" height="5.5" rx="2.5" fill="#6778D2" opacity="0.85" class="lb" style="animation-delay:0.57s"/><rect x="62" y="72" width="10" height="5.5" rx="2.5" fill="#637BD1" opacity="0.85" class="lb" style="animation-delay:0.63s"/><rect x="76" y="72" width="10" height="5.5" rx="2.5" fill="#607FCF" opacity="0.85" class="lb" style="animation-delay:0.69s"/><rect x="90" y="72" width="10" height="5.5" rx="2.5" fill="#5C82CE" opacity="0.85" class="lb" style="animation-delay:0.75s"/><rect x="104" y="72" width="10" height="5.5" rx="2.5" fill="#CA8F69" opacity="0.85" class="lb" style="animation-delay:0.81s"/><rect x="118" y="72" width="10" height="5.5" rx="2.5" fill="#D99457" opacity="0.85" class="lb" style="animation-delay:0.87s"/>
+  
+</svg>

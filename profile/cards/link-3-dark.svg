@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="92" viewBox="0 0 300 92" role="img" aria-label="Website — shinkoryuu.xyz">
+  <title>Website — shinkoryuu.xyz</title>
+  <style><![CDATA[
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url(data:font/woff2;base64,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) format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  src: url(data:font/woff2;base64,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) format('woff2');
+}
+text {
+  font-family: 'JetBrains Mono', monospace;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+    .badge {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: lPop 0.5s ease-out 1 both;
+      animation-delay: 0.16s;
+    }
+    .lb {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: lPop 0.4s ease-out 1 both;
+    }
+    @keyframes lPop {
+      from { opacity: 0; transform: scale(0.45); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  
+  ]]></style>
+  <defs>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#192235"/>
+      <stop offset="100%" stop-color="#101624"/>
+    </linearGradient>
+    <radialGradient id="glow-warm" cx="0.08" cy="0.08" r="0.55">
+      <stop offset="0%" stop-color="#F5CC96" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#F5CC96" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-sky" cx="0.92" cy="0.92" r="0.6">
+      <stop offset="0%" stop-color="#7EB0E6" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#7EB0E6" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="298" height="90" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="300" height="92" fill="url(#card-bg)"/>
+    <rect x="0" y="0" width="300" height="92" fill="url(#glow-warm)"/>
+    <rect x="0" y="0" width="300" height="92" fill="url(#glow-sky)"/>
+  </g>
+  <rect x="1" y="1" width="298" height="90" rx="18" fill="none" stroke="#273550" stroke-width="1.6"/>
+  <line x1="22" y1="2.2" x2="278" y2="2.2" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+  
+    <g class="badge">
+      <rect x="20" y="16" width="44" height="44" rx="12" fill="#1E2940" stroke="#273550" stroke-width="1.2"/>
+      <g transform="translate(30, 26) scale(1)" color="#82B4F0"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><ellipse cx="12" cy="12" rx="4" ry="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 9h17M3.5 15h17" fill="none" stroke="currentColor" stroke-width="1.6"/></g>
+    </g>
+    <text x="78" y="36" font-size="16" font-weight="700" fill="#F4F7FB">Website</text>
+    <text x="78" y="56" font-size="12" font-weight="400" fill="#94A7C6">shinkoryuu.xyz</text>
+    <rect x="20" y="72" width="10" height="5.5" rx="2.5" fill="#82B4F0" opacity="0.85" class="lb" style="animation-delay:0.35s"/><rect x="34" y="72" width="10" height="5.5" rx="2.5" fill="#81B3EF" opacity="0.85" class="lb" style="animation-delay:0.41s"/><rect x="48" y="72" width="10" height="5.5" rx="2.5" fill="#81B3ED" opacity="0.85" class="lb" style="animation-delay:0.47s"/><rect x="62" y="72" width="10" height="5.5" rx="2.5" fill="#80B2EC" opacity="0.85" class="lb" style="animation-delay:0.53s"/><rect x="76" y="72" width="10" height="5.5" rx="2.5" fill="#80B2EA" opacity="0.85" class="lb" style="animation-delay:0.59s"/><rect x="90" y="72" width="10" height="5.5" rx="2.5" fill="#7FB1E9" opacity="0.85" class="lb" style="animation-delay:0.65s"/><rect x="104" y="72" width="10" height="5.5" rx="2.5" fill="#E5C9A3" opacity="0.85" class="lb" style="animation-delay:0.71s"/><rect x="118" y="72" width="10" height="5.5" rx="2.5" fill="#F5CC96" opacity="0.85" class="lb" style="animation-delay:0.77s"/>
+  
+</svg>

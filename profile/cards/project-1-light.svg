@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="212" viewBox="0 0 630 212" role="img" aria-label="VNC-MCP — An MCP server that lets AI control your machine over VNC.">
+  <title>VNC-MCP — An MCP server that lets AI control your machine over VNC.</title>
+  <style><![CDATA[
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url(data:font/woff2;base64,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) format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  src: url(data:font/woff2;base64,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) format('woff2');
+}
+text {
+  font-family: 'JetBrains Mono', monospace;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+    .sq, .tag, .content {
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .sq { animation: pPop 0.45s ease-out 1 both; }
+    .content { animation: pSlide 0.55s ease-out 1 both; animation-delay: 0.00s; }
+    .tag { animation: pPop 0.45s ease-out 1 both; }
+    @keyframes pPop {
+      from { opacity: 0; transform: scale(0.45); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes pSlide {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  
+  ]]></style>
+  <defs>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#F2F6FC"/>
+    </linearGradient>
+    <radialGradient id="glow-warm" cx="0.08" cy="0.08" r="0.55">
+      <stop offset="0%" stop-color="#D99457" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#D99457" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-sky" cx="0.92" cy="0.92" r="0.6">
+      <stop offset="0%" stop-color="#5588CC" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#5588CC" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="628" height="210" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="630" height="212" fill="url(#card-bg)"/>
+    <rect x="0" y="0" width="630" height="212" fill="url(#glow-warm)"/>
+    <rect x="0" y="0" width="630" height="212" fill="url(#glow-sky)"/>
+  </g>
+  <rect x="1" y="1" width="628" height="210" rx="18" fill="none" stroke="#DCE5F2" stroke-width="1.6"/>
+  <line x1="22" y1="2.2" x2="608" y2="2.2" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1"/>
+  
+    <rect x="526" y="28" width="12" height="12" rx="3.5" fill="#C8DFF5" class="sq" style="animation-delay:0.10s"/><rect x="543" y="28" width="12" height="12" rx="3.5" fill="#8DBCE9" class="sq" style="animation-delay:0.20s"/><rect x="560" y="28" width="12" height="12" rx="3.5" fill="#5588CC" class="sq" style="animation-delay:0.30s"/><rect x="577" y="28" width="12" height="12" rx="3.5" fill="#D99457" class="sq" style="animation-delay:0.40s"/>
+    <g class="content">
+      <rect x="32" y="26" width="16" height="16" rx="4.5" fill="#4B89C8"/>
+      <text x="58" y="40" font-size="20" font-weight="700" fill="#1E293B">VNC-MCP</text>
+      <line x1="32" y1="58" x2="598" y2="58" stroke="#DCE5F2" stroke-width="1.1" stroke-opacity="0.85"/>
+
+      <text x="32" y="92" font-size="15" font-weight="400" fill="#64748B">An MCP server that lets AI control your machine over</text>
+      <text x="32" y="116" font-size="15" font-weight="400" fill="#64748B">VNC.</text>
+
+      <rect x="32" y="159" width="13" height="13" rx="4" fill="#4B89C8"/>
+      <text x="54" y="170" font-size="14" font-weight="700" fill="#1E293B">Python</text>
+    </g>
+    
+      <g class="tag" style="animation-delay:0.45s">
+        <rect x="544" y="152" width="54" height="28" rx="7" fill="#EBF1F8" stroke="#DCE5F2" stroke-width="1.1"/>
+        <text x="571" y="170" font-size="12" font-weight="700" text-anchor="middle" fill="#64748B">#ai</text>
+      </g>
+      <g class="tag" style="animation-delay:0.57s">
+        <rect x="482" y="152" width="54" height="28" rx="7" fill="#EBF1F8" stroke="#DCE5F2" stroke-width="1.1"/>
+        <text x="509" y="170" font-size="12" font-weight="700" text-anchor="middle" fill="#64748B">#vnc</text>
+      </g>
+      <g class="tag" style="animation-delay:0.69s">
+        <rect x="420" y="152" width="54" height="28" rx="7" fill="#EBF1F8" stroke="#DCE5F2" stroke-width="1.1"/>
+        <text x="447" y="170" font-size="12" font-weight="700" text-anchor="middle" fill="#64748B">#mcp</text>
+      </g>
+  
+</svg>

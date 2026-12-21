@@ -1,0 +1,123 @@
+{
+  "username": "thanhvn-shinkoxd",
+  "headerName": "SHINKOXD",
+  "role": "Full-Stack Developer — APIs, Backend & C++",
+  "location": "Việt Nam · Vietnam",
+  "photo": "profile/avatar.png",
+  "about": [
+    {
+      "date": "today",
+      "message": "feat: building Kryptex API & Fullcontrol-MCP"
+    },
+    {
+      "date": "this week",
+      "message": "chore: exploring MCP tooling & VNC automation"
+    },
+    {
+      "date": "last month",
+      "message": "ship: released VNC-MCP and Fullcontrol-MCP"
+    },
+    {
+      "date": "2024",
+      "message": "init: started building with C++, JS & Node.js"
+    }
+  ],
+  "stack": [
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Express", "icon": "express" },
+    { "name": "React", "icon": "react" },
+    { "name": "REST API", "icon": "rest-api" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "VS Code", "icon": "vscode" },
+    { "name": "Code::Blocks", "icon": "codeblocks" },
+    { "name": "Docker", "icon": "docker" }
+  ],
+  "projects": [
+    {
+      "name": "VNC-MCP",
+      "url": "https://github.com/thanhvn-shinkoxd/VNC-MCP",
+      "description": "An MCP server that lets AI control your machine over VNC.",
+      "language": "Python",
+      "tags": ["mcp", "vnc", "ai"]
+    },
+    {
+      "name": "Fullcontrol-MCP",
+      "url": "https://github.com/thanhvn-shinkoxd/Fullcontrol-MCP",
+      "description": "Full-control Model Context Protocol server for desktop automation.",
+      "language": "Python",
+      "tags": ["mcp", "desktop", "automation"]
+    },
+    {
+      "name": "Kryptex-API",
+      "url": "https://github.com/thanhvn-shinkoxd/Kryptex-API",
+      "description": "JavaScript wrapper and tooling for working with the Kryptex API.",
+      "language": "JavaScript",
+      "tags": ["api", "nodejs", "backend"]
+    },
+    {
+      "name": "thanhvn-shinkoxd",
+      "url": "https://github.com/thanhvn-shinkoxd/thanhvn-shinkoxd",
+      "description": "Animated square-grid SVG GitHub profile cards built with Node.js.",
+      "language": "JavaScript",
+      "tags": ["svg", "nodejs", "automation"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@thanhvn-shinkoxd",
+      "url": "https://github.com/thanhvn-shinkoxd",
+      "icon": "github"
+    },
+    {
+      "label": "Email",
+      "handle": "shinkodesu@shinkoryuu.xyz",
+      "url": "mailto:shinkodesu@shinkoryuu.xyz",
+      "icon": "email"
+    },
+    {
+      "label": "Website",
+      "handle": "shinkoryuu.xyz",
+      "url": "https://shinkoryuu.xyz",
+      "icon": "globe"
+    },
+    {
+      "label": "Repositories",
+      "handle": "4 public repos",
+      "url": "https://github.com/thanhvn-shinkoxd?tab=repositories",
+      "icon": "repo"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FAFBFD",
+      "cardTop": "#FFFDF9",
+      "cardBottom": "#F2F6FC",
+      "border": "#DCE5F2",
+      "text": "#1E293B",
+      "secondary": "#64748B",
+      "warm": "#D99457",
+      "warmSoft": "#FDF3E7",
+      "squares": ["#EBF1F8", "#C8DFF5", "#8DBCE9", "#5588CC", "#355C96"]
+    },
+    "dark": {
+      "card": "#141C2B",
+      "cardTop": "#192235",
+      "cardBottom": "#101624",
+      "border": "#273550",
+      "text": "#F4F7FB",
+      "secondary": "#94A7C6",
+      "warm": "#F5CC96",
+      "warmSoft": "#282423",
+      "squares": ["#1E2940", "#2C4369", "#4B76AF", "#7EB0E6", "#BEDCFA"]
+    }
+  }
+}
